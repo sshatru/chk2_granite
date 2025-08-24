@@ -78,8 +78,7 @@ export default function RedGraniteHandCut() {
             Red Granite Hand Made
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Discover our extensive range of premium granite and stone products, 
-            carefully selected for quality and durability.
+            All custom sizes available.
           </p>
         </div>
 

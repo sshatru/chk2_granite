@@ -35,14 +35,14 @@ export default function Hero() {
           >
             View Products
           </Button>
-          <Button
+          {/* <Button
             variant="outline"
             size="lg"
             className="border-2 border-white text-white hover:bg-white hover:text-primary px-8 py-6 text-lg font-semibold"
             onClick={() => scrollToSection("#contact")}
           >
             Get Quote
-          </Button>
+          </Button> */}
         </div>
       </div>
 

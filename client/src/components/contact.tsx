@@ -222,7 +222,7 @@ export default function Contact() {
             <div className="bg-gray-200 rounded-xl h-64 flex items-center justify-center">
               <div className="text-center text-gray-600">
                 <MapPin className="h-16 w-16 mx-auto mb-4" />
-                <p>Google Maps Integration</p>
+                <p>Google Maps Integration coming soon...</p>
                 <p className="text-sm">Location: New Delhi, India</p>
               </div>
             </div>

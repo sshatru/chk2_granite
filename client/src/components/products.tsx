@@ -210,9 +210,7 @@ export default function Products() {
             Check our Exclusive Range of Products
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Discover our extensive range of premium granite and stone products,
-            carefully selected for quality and durability.
-          </p>
+            We can also provide cobble stone in different sizes, and custom sizes are available to meet your specific project needs.          </p>
         </div>
 
         {/* Filter buttons for each category */}

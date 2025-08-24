@@ -9,11 +9,11 @@ export default function Header() {
 
   const navigation = [
     { name: "Home", href: "#home" },
-    { name: "About Us", href: "#about" },
-    // { name: "Categories", href: "#categories" },
     { name: "Products", href: "#products" },
-    { name: "Gallery", href: "#gallery" },
+    // { name: "Categories", href: "#categories" },
+    // { name: "Gallery", href: "#gallery" },
     { name: "Contact", href: "#contact" },
+    { name: "About Us", href: "#about" },
   ];
 
   const scrollToSection = (href: string) => {

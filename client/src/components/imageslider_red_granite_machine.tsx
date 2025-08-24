@@ -115,7 +115,7 @@ export default function RedGraniteMachineCut() {
             Red Granite Machine Cut
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Sizes : 4*4*4
+            All custom sizes available.
           </p>
         </div>
 
